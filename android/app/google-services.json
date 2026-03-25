@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "458412934507",
+    "project_id": "muhammad-dev-768cb",
+    "storage_bucket": "muhammad-dev-768cb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:458412934507:android:3eae86232650b68b75782e",
+        "android_client_info": {
+          "package_name": "com.example.gold"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAuPIIipEHbMvER2Kpj85Fa7YBp0FPKU0g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:458412934507:android:d27d5f5a6c744d0975782e",
+        "android_client_info": {
+          "package_name": "com.example.supabase_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAuPIIipEHbMvER2Kpj85Fa7YBp0FPKU0g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
